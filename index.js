@@ -8,8 +8,8 @@ http.createServer((req, res) => {
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'DevXDarshXRohit.aternos.me',
-    port: 63478,
+    host: 'Mecharena.aternos.me',
+    port: 19132,
     username: 'DripBot',
     version: '1.20.1',
     auth: 'offline'
